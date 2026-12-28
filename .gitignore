@@ -1,0 +1,21 @@
+# Dependencies
+/vendor/
+
+# User uploads and generated files
+/uploads/
+/logs/
+/qr_codes/
+
+# Environment files and credentials
+.env
+.env.*
+*.env
+!.env.example
+
+# Test files
+tesr_mail.php
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
